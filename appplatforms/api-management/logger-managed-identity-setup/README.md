@@ -24,5 +24,5 @@ https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/
 ## If using REST API
 You can use the Azure CLI to make direct REST API calls to manage loggers in API Management. The CLI can be downloaded and installed from here: https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-linux?view=azure-cli-latest&pivots=apt
 
-If using Linux/Bash, [please use this guide](azure-cli-on-linux.md)
-If using Windows/PowerShell, [please use this guide](azure-cli-on.windows.md)
+- If using Linux/Bash, [please use this guide](azure-cli-on-linux.md)
+- If using Windows/PowerShell, [please use this guide](azure-cli-on.windows.md)
