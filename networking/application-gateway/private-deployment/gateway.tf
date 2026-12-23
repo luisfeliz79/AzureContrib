@@ -125,10 +125,6 @@ resource "azurerm_application_gateway" "gw1" {
 
   }
 
-  # Configure the Default TLS Profile
- 
-
-
   request_routing_rule {
     name                       = local.https_request_routing_rule_name
     priority                   = 100
